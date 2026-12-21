@@ -4,7 +4,7 @@
 
 Detached homes only (fixer-uppers welcome) on quiet, isolated ravine or creek lots in Oakville and nearby quieter pockets of Burlington, Waterdown and Milton. Around $1.0M CAD base, up to about $1.5M CAD for standout deals or investments.
 
-Last updated: 2026-12-20. Currently tracking **29** detached listings: 4 Tier 1, 12 Tier 2, 13 Tier 3.
+Last updated: 2026-12-21. Currently tracking **32** detached listings: 4 Tier 1, 14 Tier 2, 14 Tier 3.
 
 - Tier 1: great find (strong ravine/creek backing, quiet setting, compelling price). Seller and price history researched.
 - Tier 2: good price or some other noteworthy aspect.
